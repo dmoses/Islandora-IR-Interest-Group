@@ -37,10 +37,10 @@ Each meeting of the IIRIG will be chaired by a different interest group member o
 * Proceed with chair duties (listed above) for upcoming meeting
 
 ## Production Islandora IRs
-* [Open Access Kent State (OAKS)](https://oaks.kent.edu) (Kent State University) v8
-* [eScholarship@BC](http://dlib.bc.edu/) (Boston College) v7
-* [DigiNole Research Repository](http://diginole.lib.fsu.edu/repository) (Florida State University) v8
-* [Niner Commons](https://ninercommons.uncc.edu/) (University of North Carolina, Charlotte) v7
+* [Open Access Kent State (OAKS)](https://oaks.kent.edu) (Kent State University) D10
+* [University Repository at Boston College](https://ur.bc.edu) (Boston College) D11)
+* [IslandScholar](https://islandscholar.ca) (University of Prince Edward Island) D10
+* [The Preserve](https://preserve.lehigh.edu/) (Lehigh University) D11
 
 ## Membership
 * Don Richards (Johns Hopkins University)
